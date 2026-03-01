@@ -1,0 +1,13 @@
+# Rust build artifacts
+/target
+Cargo.lock
+
+# Editor/IDE files
+.vscode/
+.idea/
+.claude/
+*.swp
+*.swo
+*~
+.DS_Store
+
